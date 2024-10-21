@@ -1,5 +1,4 @@
 # add the env file to  te  git ignore
-.env
 
 # add the environment file 
 stability_env
@@ -10,3 +9,5 @@ stability_env
 
 #  add the  image 
 blur_img.png
+config.bat
+node_modules
